@@ -2,7 +2,7 @@
 
 This project develops a Linear Regression model to predict house prices based on features like number of rooms, location, size, etc.
 
-## Steps to Run
+## Steps to Run the project
 1. Download a dataset from Kaggle (example: House Prices - Advanced Regression Techniques) and place it in the **data/** folder.
 2. Install dependencies: `pip install -r requirements.txt`
 3. Run training script: `python train.py`
